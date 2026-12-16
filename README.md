@@ -20,6 +20,7 @@ Today I work on networks, servers and security labs, firmware in C, and websites
 - 🎓 Bachelor of Computer Science at Algoma University, finishing May 2027
 - 🔐 Studying for CompTIA Security+ (SY0-701), after A+ and Network+
 - 🌐 Maintaining the four client websites below
+- 📈 Built [**MacroPing**](https://www.caninc.org/macroping) at CaninC: a free Windows and Mac app that sends market news and fast price alerts to your own Telegram bot
 
 ## Client work
 
@@ -31,6 +32,12 @@ These are live sites for real businesses. The code is in private repositories, s
 | **SEENCO Financial Services** | Public website with lead-capture forms, plus a sign-in portal for advisors and admins: role-based access, deal submission and admin review, contracting, payouts and reports. Next.js, TypeScript, NextAuth, Prisma, Resend. |
 | [**CaninC**](https://www.caninc.org) | Website for an IT services company. Next.js, React, TypeScript and Tailwind CSS. |
 | [**ABT Electric**](https://abtelectric.ca) | Toronto electrical contractor. Service pages, navigation and internal links, contact forms, deployment checks and production QA. |
+
+## Product
+
+| Product | What it is |
+|---|---|
+| [**MacroPing: Market News Bot**](https://www.caninc.org/macroping) | Free desktop app for Windows and Mac, built at CaninC. Watches gold, bitcoin, ether and the main forex pairs, breaking headlines and the economic calendar, and alerts through the user's own Telegram bot, in 11 languages, with an optional AI view from seven providers. Python engine with a pywebview window, Inno Setup installer on Windows, and Mac builds on GitHub Actions for Apple chip and Intel. Source is private; [product page on GitHub](https://github.com/can-inc/macroping). |
 
 ## Embedded and hardware
 
